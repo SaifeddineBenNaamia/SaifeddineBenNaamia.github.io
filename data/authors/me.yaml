@@ -1,0 +1,83 @@
+# Your profile. Shown on the home page and the CV page.
+# PLACEHOLDER content: replace everything marked "placeholder".
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Saifeddine Ben Naamia
+  given: Saifeddine
+  family: Ben Naamia
+  alternate: ''
+  pronunciation: ''
+  pronouns: ''
+postnominals: []
+role: Your role (placeholder)
+bio: |
+  A short bio goes here (placeholder). Two or three sentences on who you are,
+  what you work on and what you're curious about.
+
+affiliations:
+  - name: Your institution (placeholder)
+    url: ''
+
+links:
+  - icon: at-symbol
+    url: mailto:you@example.com
+    label: E-mail Me
+  - icon: brands/github
+    url: https://github.com/SaifeddineBenNaamia
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/
+
+interests:
+  - Research interest 1
+  - Research interest 2
+  - Research interest 3
+
+education:
+  - degree: Degree name (placeholder)
+    institution: University name
+    start: 2023-09-01
+    summary: |
+      Focus area / thesis topic.
+  - degree: Previous degree (placeholder)
+    institution: University name
+    start: 2020-09-01
+    end: 2023-06-30
+
+experience:
+  - role: Role (placeholder)
+    org: Company or lab
+    start: 2024-03-01
+    end: 2024-08-31
+    summary: |
+      One or two lines on what you did.
+
+skills:
+  - name: Technical skills
+    items:
+      - label: Python
+        level: 4
+      - label: Skill two
+        level: 3
+  - name: Research & communication
+    items:
+      - label: Academic writing
+        level: 4
+
+languages:
+  - name: Language 1 (placeholder)
+    level: 5
+    label: Native
+  - name: Language 2 (placeholder)
+    level: 4
+    label: Fluent
+
+awards:
+  - title: Award or scholarship (placeholder)
+    awarder: Awarding body
+    date: "2025-06-01"
+    summary: One line about it.
+    icon: hero/trophy

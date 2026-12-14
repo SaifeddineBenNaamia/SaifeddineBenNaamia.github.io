@@ -1,0 +1,17 @@
+# Navigation links. `weight` sets the order.
+main:
+  - name: About
+    url: /
+    weight: 10
+  - name: CV
+    url: experience/
+    weight: 20
+  - name: Projects
+    url: projects/
+    weight: 30
+  - name: Papers
+    url: publications/
+    weight: 40
+  - name: Ideas
+    url: blog/
+    weight: 50

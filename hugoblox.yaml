@@ -1,0 +1,8 @@
+build:
+  hugo_version: '0.161.1'  # 0.162.0 breaks the current HugoBlox modules
+deploy:
+  # Deployment target: github-pages, netlify, vercel, cloudflare, or none
+  host: 'github-pages'
+template:
+  id: "academic-cv"
+  name: "Academic CV"
