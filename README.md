@@ -1,37 +1,31 @@
-## Welcome to GitHub Pages
+# saifeddinebennaamia.github.io
 
-You can use the [editor on GitHub](https://github.com/tonyflo/demo/edit/main/README.md) to maintain and preview the content for your website in Markdown files.
+Personal website of Saifeddine Ben Naamia, live at <https://saifeddinebennaamia.github.io>.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+Built with the free [Hugo Blox Academic CV](https://hugoblox.com/templates/academic-cv) template (MIT). A GitHub Actions workflow (`.github/workflows/deploy.yml`) builds and publishes the site on every push to `main`.
 
-### Markdown
+**One-time setup:** in the repo's *Settings → Pages*, set **Source** to **GitHub Actions**.
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+## Where to edit things
 
-```markdown
-Syntax highlighted code block
+| What | File |
+| --- | --- |
+| Name, bio, links, education, experience, skills, awards | `data/authors/me.yaml` |
+| Profile photo | `assets/media/authors/me.png` |
+| Home page sections | `content/_index.md` |
+| CV page layout | `content/experience.md` |
+| CV PDF (Download CV button) | `static/uploads/resume.pdf` |
+| Projects | `content/projects/<name>/index.md` |
+| Papers | `content/publications/<name>/index.md` (or add `publications.bib`) |
+| Ideas / blog posts | `content/blog/<name>/index.md` |
+| Menu | `config/_default/menus.yaml` |
+| Colors, fonts, site settings | `config/_default/params.yaml` |
 
-# Header 1
-## Header 2
-### Header 3
+## Preview locally (optional)
 
-- Bulleted
-- List
+Needs Hugo Extended 0.161.1, Go and Node.js:
 
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
+```sh
+npm install
+hugo server
 ```
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/tonyflo/demo/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
