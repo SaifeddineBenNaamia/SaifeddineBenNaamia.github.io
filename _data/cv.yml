@@ -1,0 +1,30 @@
+# Edit your CV here. Each section has a list of entries.
+# Fields: when, title, where (optional), details (optional, Markdown allowed)
+- section: Education
+  entries:
+    - when: 2023 – present
+      title: Degree (e.g. PhD in ...)
+      where: University name, City
+      details: "Thesis / focus area. Advisor: Name."
+    - when: 2020 – 2023
+      title: Previous degree
+      where: University name, City
+
+- section: Experience
+  entries:
+    - when: 2024
+      title: Role (e.g. Research Intern)
+      where: Company or lab, City
+      details: One or two lines on what you did.
+
+- section: Skills
+  entries:
+    - when: Languages
+      title: Python, C++, ...
+    - when: Tools
+      title: PyTorch, Git, LaTeX, ...
+
+- section: Awards
+  entries:
+    - when: 2025
+      title: Award or scholarship name

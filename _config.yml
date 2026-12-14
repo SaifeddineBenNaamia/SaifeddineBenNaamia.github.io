@@ -1,0 +1,38 @@
+# Site settings. Edit these first.
+title: Saifeddine Ben Naamia
+description: Personal website. CV, projects, papers and ideas.
+author:
+  name: Saifeddine Ben Naamia
+  role: "Your role / title here"          # e.g. "PhD student in ..."
+  affiliation: "Your institution here"
+  email: ""                               # optional, shown on the About page
+  github: SaifeddineBenNaamia
+  linkedin: ""                            # LinkedIn username, optional
+  scholar: ""                             # Google Scholar user id, optional
+  orcid: ""                               # optional
+
+url: "https://saifeddinebennaamia.github.io"
+baseurl: ""
+
+# Navigation (order shown in the header)
+nav:
+  - { title: About, url: / }
+  - { title: CV, url: /cv/ }
+  - { title: Projects, url: /projects/ }
+  - { title: Papers, url: /papers/ }
+  - { title: Ideas, url: /ideas/ }
+
+permalink: /ideas/:year/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: ideas/feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

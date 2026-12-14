@@ -1,0 +1,18 @@
+# One entry per paper. Your name in `authors` is bolded automatically
+# if written exactly as in _config.yml (author.name).
+# Put PDFs in assets/files/ and link them as /assets/files/name.pdf
+- title: "Title of your paper (placeholder)"
+  authors: Saifeddine Ben Naamia, Coauthor One, Coauthor Two
+  venue: Conference or Journal Name (Acronym)
+  year: 2026
+  links:
+    - { name: PDF, url: "/assets/files/paper1.pdf" }
+    - { name: arXiv, url: "https://arxiv.org/" }
+    - { name: Code, url: "https://github.com/SaifeddineBenNaamia" }
+
+- title: "Another paper title (placeholder)"
+  authors: Coauthor One, Saifeddine Ben Naamia
+  venue: Workshop Name
+  year: 2025
+  links:
+    - { name: PDF, url: "/assets/files/paper2.pdf" }
