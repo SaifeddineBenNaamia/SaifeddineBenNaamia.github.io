@@ -1,0 +1,20 @@
+/* Smaller, outlined "Download CV" button on the home page */
+.mb-16 > a[href$="resume.pdf"] {
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--color-primary-700, #4338ca);
+  border: 1px solid currentColor;
+  box-shadow: none;
+}
+.mb-16 > a[href$="resume.pdf"]:hover {
+  transform: none;
+  background: var(--color-primary-50, #eef2ff);
+  box-shadow: none;
+}
+.dark .mb-16 > a[href$="resume.pdf"] { color: var(--color-primary-300, #a5b4fc); }
+.dark .mb-16 > a[href$="resume.pdf"]:hover { background: rgba(255,255,255,.06); }
+.mb-16 > a[href$="resume.pdf"] svg { width: 1rem; height: 1rem; margin-right: .5rem; }
+.mb-16:has(> a[href$="resume.pdf"]) { margin-bottom: 2.5rem; }
